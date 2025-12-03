@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de Operaciones Básicas en JavaScript</title>
+    <link rel="stylesheet" href="Css/Style.Css">
+</head>
+<body>
+
+    <audio id="beep" src="https://www.soundjay.com/misc/sounds/bell-ringing-05.mp3"></audio>
+
+    <h1>Calculadora</h1>
+
+    <div class="calculadora">
+
+        <input type="number" id="num1" placeholder="Número 1">
+        <input type="number" id="num2" placeholder="Número 2">
+
+        <button onclick="sumar()">
+            <img src="Img/sumar.png" width="30">
+        </button>
+
+        <button onclick="restar()">
+            <img src="Img/Restar.png" width="30">
+        </button>
+
+        <button onclick="multiplicar()">
+            <img src="Img/Multiplicar.png" width="30">
+        </button>
+
+        <button onclick="dividir()">
+            <img src="Img/Division.png" width="30">
+        </button>
+
+        <button onclick="limpiar()">
+            <img src="Img/borrar.png" width="30">
+        </button>
+
+        <h2 id="resultado">Resultado: </h2>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
